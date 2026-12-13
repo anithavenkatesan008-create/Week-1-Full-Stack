@@ -1,0 +1,204 @@
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: #10101a;
+  color: white;
+  min-height: 100vh;
+}
+
+/* Header */
+.header {
+  background: linear-gradient(135deg, #240046, #5a189a);
+  color: white;
+  text-align: center;
+  padding: 40px 20px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.5);
+}
+
+.header h1 {
+  font-size: 38px;
+  letter-spacing: 3px;
+  margin-bottom: 10px;
+}
+
+.header p {
+  color: #e0aaff;
+  font-size: 16px;
+}
+
+/* Main Container */
+.container {
+  max-width: 1100px;
+  margin: 35px auto;
+  padding: 20px;
+}
+
+.section-title {
+  color: #e0aaff;
+  margin-bottom: 25px;
+  font-size: 27px;
+}
+
+/* Search Bar */
+.search-bar {
+  margin-bottom: 20px;
+}
+
+.search-bar input {
+  width: 100%;
+  padding: 15px;
+  border: 2px solid #7b2cbf;
+  border-radius: 10px;
+  font-size: 16px;
+  background: #1e1e2e;
+  color: white;
+  outline: none;
+}
+
+.search-bar input::placeholder {
+  color: #aaa;
+}
+
+/* Category Filter */
+.category-filter {
+  width: 100%;
+  padding: 14px;
+  margin-bottom: 30px;
+  border: 2px solid #7b2cbf;
+  border-radius: 10px;
+  font-size: 16px;
+  background: #1e1e2e;
+  color: white;
+  cursor: pointer;
+}
+
+/* Movie Cards */
+.blog-container {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 25px;
+}
+
+.blog-card {
+  background: #1e1e2e;
+  padding: 28px;
+  border-radius: 14px;
+  border: 1px solid #3c096c;
+  box-shadow: 0 5px 18px rgba(0, 0, 0, 0.4);
+  transition: 0.3s;
+}
+
+.blog-card:hover {
+  transform: translateY(-6px);
+  border-color: #c77dff;
+  box-shadow: 0 8px 25px rgba(123, 44, 191, 0.3);
+}
+
+.category {
+  display: inline-block;
+  background: #7b2cbf;
+  color: white;
+  padding: 7px 13px;
+  border-radius: 20px;
+  font-size: 12px;
+  margin-bottom: 18px;
+}
+
+.blog-card h2 {
+  color: #e0aaff;
+  margin-bottom: 15px;
+  font-size: 23px;
+}
+
+.blog-card p {
+  color: #ddd;
+  line-height: 1.7;
+  margin-bottom: 15px;
+}
+
+.blog-card .rating {
+  color: #ffd166;
+  font-weight: bold;
+}
+
+.blog-card small {
+  color: #c77dff;
+  font-size: 13px;
+}
+
+/* Mobile Responsive */
+@media (max-width: 650px) {
+  .blog-container {
+    grid-template-columns: 1fr;
+  }
+
+  .header h1 {
+    font-size: 28px;
+  }
+
+  .container {
+    padding: 15px;
+  }
+}
+
+/* Movie Card Layout */
+.blog-card {
+  padding: 0;
+  overflow: hidden;
+  background: #1e1e2e;
+  border-radius: 14px;
+  border: 1px solid #3c096c;
+  box-shadow: 0 5px 18px rgba(0, 0, 0, 0.4);
+  transition: 0.3s;
+}
+
+/* Movie Poster */
+.movie-poster {
+  width: 100%;
+  height: 350px;
+  object-fit: cover;
+  display: block;
+  background: #292943;
+}
+
+/* Movie Details */
+.movie-details {
+  padding: 22px;
+}
+
+/* Hover Effect */
+.blog-card:hover {
+  transform: translateY(-6px);
+  border-color: #c77dff;
+  box-shadow: 0 8px 25px rgba(123, 44, 191, 0.3);
+}
+
+/* Mobile Poster */
+@media (max-width: 650px) {
+  .movie-poster {
+    height: 400px;
+    object-fit: contain;
+  }
+}
+
+/* Smaller Movie Posters */
+.movie-poster {
+  width: 100%;
+  height: 260px;
+  object-fit: contain;
+  display: block;
+  background: #151522;
+}
+
+/* Mobile Poster Size */
+@media (max-width: 650px) {
+  .movie-poster {
+    height: 240px;
+  }
+}
